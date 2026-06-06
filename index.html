@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio | Nguyễn Đức Anh</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deep: '#090D16',      /* Deep Obsidian Sky */
+                        surface: '#131C2E',   /* Metallic Slate */
+                        accent1: '#00F5D4',   /* Cyber Neon Teal */
+                        accent2: '#6366F1',   /* Electric Indigo */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Sora', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles for Glow and Layering */
+        body { background-color: #090D16; overflow-x: hidden; }
+        
+        .bg-glow {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(99,102,241,0.08) 0%, rgba(9,13,22,0) 70%);
+            z-index: -1; pointer-events: none;
+        }
+
+        .glass-nav {
+            background: rgba(9, 13, 22, 0.6);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .bento-card {
+            background-color: #131C2E;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(0, 245, 212, 0.4);
+            box-shadow: 0 0 25px rgba(0, 245, 212, 0.15);
+        }
+
+        /* Custom Scrollbar for S6 */
+        .custom-scroll::-webkit-scrollbar { width: 6px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #090D16; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #6366F1; border-radius: 4px; }
+    </style>
+</head>
+<body class="text-gray-300 font-sans antialiased selection:bg-accent1 selection:text-deep">
+
+    <div class="bg-glow"></div>
+
+    <nav class="fixed w-full z-50 glass-nav py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <span class="font-display font-bold text-white tracking-tight">NDA.</span>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#s1" class="hover:text-accent1 transition-colors">Giới thiệu</a>
+                <a href="#s2" class="hover:text-accent1 transition-colors">Dữ liệu</a>
+                <a href="#s3" class="hover:text-accent1 transition-colors">AI & Nhóm</a>
+                <a href="#s4" class="hover:text-accent1 transition-colors">Sáng tạo</a>
+                <a href="#s5" class="hover:text-accent1 transition-colors">Đạo đức</a>
+                <a href="#s6" class="hover:text-accent1 transition-colors">Tổng kết</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative">
+        <section id="s1" class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20 gsap-fade">
+            <h2 class="text-accent1 text-sm md:text-base tracking-[0.2em] uppercase mb-4">Digital Portfolio</h2>
+            <h1 class="font-display text-5xl md:text-7xl lg:text-8xl text-white font-extrabold leading-tight tracking-tighter mb-6">
+                Nguyễn Đức <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent2 to-accent1">Anh</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mb-2">
+                MSV: 25021051 | Ngành: Cơ kỹ thuật
+            </p>
+            <p class="text-md text-gray-500 max-w-2xl mb-10">
+                Đại học Công nghệ (UET) - ĐHQGHN
+            </p>
+            <p class="text-base text-gray-300 max-w-xl italic">
+                "Trình bày và lưu trữ sản phẩm học tập cá nhân, ứng dụng công nghệ số vào nghiên cứu và phát triển kỹ năng chuyên môn."
+            </p>
+        </section>
+
+        <section id="s2" class="min-h-screen flex items-center py-20 px-6 max-w-6xl mx-auto gsap-fade">
+            <div class="w-full">
+                <div class="mb-12 text-center md:text-left">
+                    <h3 class="text-accent2 text-sm font-bold uppercase tracking-wider mb-2">Phần 1</h3>
+                    <h2 class="font-display text-3xl md:text-5xl text-white">Quản lý & Đánh giá Thông tin</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bento-card p-8 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-display text-xl text-white mb-3">Thao tác Tệp & Thư mục</h4>
+                            <p class="text-sm text-gray-400 mb-6 leading-relaxed">Xây dựng cấu trúc thư mục dạng cây tối ưu và quy tắc đặt tên tệp chuẩn mực cho các dự án kỹ thuật.</p>
+                            <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                                <p class="text-sm text-accent1 italic">"Việc chuẩn hóa cấu trúc thư mục giúp em tối ưu hóa thời gian tìm kiếm đáng kể."</p>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1_emVTTQ7t2v1PiQPPh2XmuL2iFK-39Yt/view" target="_blank" class="inline-flex justify-center items-center py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors w-full">
+                            Truy cập bài 1
+                        </a>
+                    </div>
+
+                    <div class="bento-card p-8 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-display text-xl text-white mb-3">Tìm kiếm Học thuật</h4>
+                            <p class="text-sm text-gray-400 mb-6 leading-relaxed">Sử dụng các toán tử nâng cao (AND, OR, "") để trích xuất dữ liệu và xây dựng bảng đánh giá nguồn tin độc lập.</p>
+                            <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                                <p class="text-sm text-accent1 italic">"Kỹ năng này mở ra cách tiếp cận tài liệu học thuật chuyên ngành chính xác và có chiều sâu hơn."</p>
+                            </div>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1z7iVFFxKvXDkOxK4RgYojbnzhbEq9xTF/view" target="_blank" class="inline-flex justify-center items-center py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors w-full">
+                            Truy cập bài 2
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="s3" class="min-h-screen flex items-center py-20 px-6 max-w-6xl mx-auto gsap-fade">
+            <div class="w-full">
+                <div class="mb-12 text-center md:text-left">
+                    <h3 class="text-accent2 text-sm font-bold uppercase tracking-wider mb-2">Phần 2</h3>
+                    <h2 class="font-display text-3xl md:text-5xl text-white">Khai thác AI & Làm việc Nhóm</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bento-card p-8">
+                        <h4 class="font-display text-xl text-white mb-3">Tối ưu Prompt AI</h4>
+                        <p class="text-sm text-gray-400 mb-6">So sánh sự khác biệt của đầu ra dữ liệu trước và sau khi áp dụng kỹ thuật viết Prompt cấu trúc.</p>
+                        <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                            <p class="text-sm text-accent1 italic">"Hiểu rõ cách 'giao tiếp' với AI giúp em trích xuất và tính toán dữ liệu hiệu quả cao nhất."</p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1rQGHhhPS-pTOZPpe2Cday0yVRhJKQkxD/view" target="_blank" class="inline-flex justify-center w-full py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors">Truy cập bài 3</a>
+                    </div>
+                    <div class="bento-card p-8">
+                        <h4 class="font-display text-xl text-white mb-3">Hợp tác Trực tuyến</h4>
+                        <p class="text-sm text-gray-400 mb-6">Minh chứng triển khai dự án nhóm thông qua các nền tảng quản lý công việc và chia sẻ tài nguyên số.</p>
+                        <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                            <p class="text-sm text-accent1 italic">"Công cụ nhóm trực tuyến giúp quá trình phối hợp đồ án trở nên liền mạch và minh bạch."</p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1k51BhcOtrc26mx40-JHg-dB5PtRziSNE/view" target="_blank" class="inline-flex justify-center w-full py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors">Truy cập bài 4</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="s4" class="min-h-screen flex items-center py-20 px-6 max-w-6xl mx-auto gsap-fade">
+            <div class="w-full">
+                <div class="mb-12 text-center md:text-left">
+                    <h3 class="text-accent2 text-sm font-bold uppercase tracking-wider mb-2">Phần 3 & 4</h3>
+                    <h2 class="font-display text-3xl md:text-5xl text-white">Sáng tạo Số & Trách nhiệm AI</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bento-card p-8">
+                        <h4 class="font-display text-xl text-white mb-3">Nội dung Sinh bởi AI</h4>
+                        <p class="text-sm text-gray-400 mb-6">Sản phẩm hoàn thiện (hình ảnh/bài viết) được hỗ trợ bởi các công cụ Trí tuệ nhân tạo tạo sinh.</p>
+                        <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                            <p class="text-sm text-accent1 italic">"AI khơi gợi góc nhìn sáng tạo mới, hỗ trợ đắc lực trong việc trình bày các ý tưởng kỹ thuật."</p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1TJMUh8HnC9UZTZEPjRKYBZYLmxG9hAxH/view" target="_blank" class="inline-flex justify-center w-full py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors">Truy cập bài 5</a>
+                    </div>
+                    <div class="bento-card p-8">
+                        <h4 class="font-display text-xl text-white mb-3">Đạo đức trong AI</h4>
+                        <p class="text-sm text-gray-400 mb-6">Bộ quy tắc cá nhân về việc ứng dụng AI một cách minh bạch, có kiểm chứng và tôn trọng bản quyền.</p>
+                        <div class="bg-deep/50 p-4 rounded-lg border border-white/5 mb-6">
+                            <p class="text-sm text-accent1 italic">"Bộ nguyên tắc là kim chỉ nam để em duy trì sự trung thực và trách nhiệm trong học tập, nghiên cứu."</p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/13IwUpp9KYjI3I54nkisDMw0Wz_Divnua/view" target="_blank" class="inline-flex justify-center w-full py-3 px-6 bg-accent2 hover:bg-accent1 hover:text-deep text-white font-medium rounded-lg transition-colors">Truy cập bài 6</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="s6" class="min-h-screen flex items-center py-20 px-6 max-w-4xl mx-auto gsap-fade">
+            <div class="bento-card w-full p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-accent1"></div>
+                <h3 class="text-accent1 text-sm font-bold uppercase tracking-wider mb-2">Phần cuối</h3>
+                <h2 class="font-display text-3xl md:text-5xl text-white mb-8">Trải nghiệm & Đúc kết</h2>
+                
+                <div class="h-64 overflow-y-auto custom-scroll pr-4 text-gray-400 space-y-4 leading-relaxed">
+                    <p>Môn học Nhập môn Công nghệ số đã mang đến cho em nhiều kiến thức cơ bản nhưng vô cùng thiết thực về việc ứng dụng công nghệ trong môi trường học thuật và kỹ thuật.</p>
+                    <p>Đặc biệt, thông qua dự án Digital Portfolio này, em có cơ hội tổng hợp các thông tin, tài liệu và định hướng phát triển của bản thân trên một nền tảng số đồng nhất. Quá trình thực hiện giúp em rèn luyện tư duy hệ thống - một kỹ năng cốt lõi của ngành Cơ kỹ thuật - từ việc sắp xếp cấu trúc tệp tin đến việc trình bày layout logic.</p>
+                    <p>Em nhận thấy Digital Portfolio không chỉ dừng lại ở một bài tập môn học. Nó chính là công cụ hữu ích, là một "bản vẽ kỹ thuật" về năng lực cá nhân, giúp em tự tin giới thiệu bản thân trong chặng đường học tập và nghiên cứu sắp tới.</p>
+                </div>
+                
+                <div class="mt-8 pt-8 border-t border-white/10 flex items-center space-x-4">
+                    <div class="w-12 h-12 rounded-full bg-accent2/20 flex items-center justify-center text-accent1 font-display font-bold">
+                        ĐA
+                    </div>
+                    <div>
+                        <p class="text-white font-display">Nguyễn Đức Anh</p>
+                        <p class="text-sm text-gray-500">Người thực hiện Portfolio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hiệu ứng Fade in khi scroll cho các section
+        gsap.utils.toArray('.gsap-fade').forEach(section => {
+            gsap.fromTo(section, 
+                { opacity: 0, y: 50 },
+                {
+                    opacity: 1, 
+                    y: 0,
+                    duration: 1,
+                    ease: "power3.out",
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top 80%", // Kích hoạt khi đỉnh section chạm 80% màn hình
+                    }
+                }
+            );
+        });
+    </script>
+</body>
+</html>
